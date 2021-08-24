@@ -79,7 +79,7 @@ GET /stores/:storeid
         "tagId": "태그 id",
         "tag": "tag명"
       }
-    ]
+    ],
     "menu": [
       {
         "menu": "메뉴명",
@@ -108,7 +108,7 @@ GET /stores/:storeid
 ```json
 POST /stores
 
-Authentication: [발급받은 점주JWT토큰]
+Authentication: (발급받은 점주JWT토큰)
 
 {
   "number": "매장 번호",
