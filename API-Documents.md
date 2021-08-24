@@ -2,7 +2,7 @@
 
 해당 문서에선 요청과 응답의 형식을 아래와 같은 방법으로 작성됩니다.
 
-## form
+### form
 
 ```json
 method end-point (requset) / status-code message (response)
@@ -14,7 +14,7 @@ header
 }
 ```
 
-## request 예시
+### request 예시
 
 ```json
 POST /hello/world
@@ -26,7 +26,7 @@ Authentication: bearer [발급받은JWT토큰]
 }
 ```
 
-## response 예시
+### response 예시
 
 ```json
 200 OK
@@ -37,44 +37,48 @@ Set-Cookie: hello=world
   "message": "안녕하세요"
 }
 ```
+<br>
+<br>
 
 # 시작
 
-### `GET /`
+## `GET /`
 
 메인페이지 받아올 수 있습니다.
 
-## request
+### request
 
 ```json
 GET /
 ```
 
-## response
+### response
 
 응답으로 웹앱을 보내줍니다.
 
+<br>
+<br>
 
 # 사용자
 
-### `POST /users/signup`
+## `POST /users/signup`
 
 회원가입 요청을 보냅니다.
 
-## Request
+### Request
 
 ```json
 POST /user/signup
 
 {
-	"email": "사용자 이메일",
-	"password": "사용자 비밀번호",
-	"nickname": "사용자 닉네임",
-	"mobile": "사용자 핸드폰 번호"
+  "email": "사용자 이메일",
+  "password": "사용자 비밀번호",
+  "nickname": "사용자 닉네임",
+  "mobile": "사용자 핸드폰 번호"
 }
 ```
 
-## Response
+### Response
 
 ### 회원가입 완료
 
@@ -82,8 +86,8 @@ POST /user/signup
 201 Created
 
 {
-	"data": "",
-	"message": "-임시- 회원가입 성공"
+  "data": "",
+  "message": "-임시- 회원가입 성공"
 }
 ```
 
@@ -94,8 +98,8 @@ POST /user/signup
 ```json
 400 Bad Request
 {
-	"data": "",
-	"message": "-임시- 잘못된 요청"
+  "data": "",
+  "message": "-임시- 잘못된 요청"
 }
 ```
 
@@ -108,10 +112,14 @@ POST /user/signup
 	"message": "-임시- 이메일 중복"
 }
 ```
+<br>
+<br>
 
-### `POST /users/signin`
+## `POST /users/signin`
 
-## request
+로그인 요청을 보냅니다.
+
+### request
 
 ```json
 POST users/signin
@@ -121,7 +129,7 @@ POST users/signin
 }
 ```
 
-## response
+### response
 
 ### 로그인 성공
 
@@ -147,11 +155,14 @@ Set-Cookie: JWT토큰
 	"message": "-임시- 로그인 실패"
 }
 ```
-### `POST /users/logout`
+
+<br>
+
+## `POST /users/logout`
 
 로그아웃 요청을 보냅니다.
 
-## request
+### request
 
 ```json
 POST /users/logout
@@ -161,7 +172,7 @@ POST /users/logout
 }
 ```
 
-## response
+### response
 
 ```json
 200 OK
@@ -170,12 +181,15 @@ POST /users/logout
 	"message": "-임시- 로그아웃 완료"
 }
 ```
-### `GET /mypage/:userid`
+
+<br>
+
+## `GET /mypage/:userid`
 
 마이페이지에 표시될 정보를 요청합니다.
 유저정보, 유저즐겨찾기 등
 
-## request
+### request
 
 ```json
 GET /mypage/:userid
@@ -183,7 +197,7 @@ GET /mypage/:userid
 Authentication: bearer [발급받은JWT토큰]
 ```
 
-## response
+### response
 
 ### 요청 완료
 
@@ -214,11 +228,11 @@ Authentication: bearer [발급받은JWT토큰]
 
 # 매장
 
-### `POST /stores/search`
+## `POST /stores/search`
 
 해당조건에 따른 매장을 검색 요청합니다.
 
-## request
+### request
 
 ```json
 POST /search/stores
@@ -231,7 +245,7 @@ POST /search/stores
 
 [request parameters](https://www.notion.so/d4198fa1db7e4bd08d1bc927cfcca3e3)
 
-## response
+### response
 
 ### 검색 성공 (검색된 매장 1개 이상)
 
@@ -256,18 +270,19 @@ POST /search/stores
 	"message": "-임시- 검색결과 없음"
 }
 ```
+<br>
 
-### `GET /stores/:storeid`
+## `GET /stores/:storeid`
 
 매장 정보를 요청합니다.
 
-## request
+### request
 
 ```json
 GET /stores/:storeid
 ```
 
-## response
+### response
 
 ```json
 200 OK
@@ -303,12 +318,13 @@ GET /stores/:storeid
 	}
 }
 ```
+<br>
 
-### `POST /stores`
+## `POST /stores`
 
 매장 등록 요청합니다.
 
-## request
+### request
 
 ```json
 POST /stores
@@ -331,7 +347,7 @@ Authentication: [발급받은 점주JWT토큰]
 }
 ```
 
-## response
+### response
 
 ```json
 200 OK
@@ -343,11 +359,11 @@ Authentication: [발급받은 점주JWT토큰]
 
 # 리뷰
 
-### `POST /stores/rivews`
+## `POST /stores/rivews`
 
 리뷰 작성요청을 합니다.
 
-## request
+### request
 
 ```json
 POST /stores/rivews
@@ -363,7 +379,7 @@ Authentication: bearer [발급받은 JWT토큰]
 }
 ```
 
-## response
+### response
 
 ### 리뷰 작성 완료
 
@@ -385,12 +401,13 @@ Authentication: bearer [발급받은 JWT토큰]
 	"message": "-임시- 이미 리뷰를 작성함"
 }
 ```
+<br>
 
-### `PUT /stores/rivews`
+## `PUT /stores/rivews`
 
 리뷰 수정요청을 합니다.
 
-## request
+### request
 
 ```json
 PUT /stores/rivews
@@ -406,7 +423,7 @@ Authentication: bearer [발급받은 JWT토큰]
 }
 ```
 
-## response
+### response
 
 ```json
 200 OK
@@ -417,17 +434,19 @@ Authentication: bearer [발급받은 JWT토큰]
 
 ```
 
-### `DELETE /stroes/rivews/:rivewid`
+<br>
+
+## `DELETE /stroes/rivews/:rivewid`
 
 리뷰 삭제요청을 합니다.
 
-## request
+### request
 
 ```json
 DELETE /stores/rivews/:rivewid
 ```
 
-## response
+### response
 
 ```json
 200 OK
