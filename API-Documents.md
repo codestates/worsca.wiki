@@ -10,7 +10,7 @@ method end-point (requset) / status-code message (response)
 header
 
 {
-  body
+  "body"
 }
 ```
 
@@ -19,7 +19,7 @@ header
 ```json
 POST /hello/world
 
-Authentication: bearer [발급받은JWT토큰]
+Authentication: bearer "발급받은JWT토큰"
 
 {
   "data": "hello world"
