@@ -22,7 +22,7 @@ POST /hello/world
 Authentication: bearer [발급받은JWT토큰]
 
 {
-	"data": "hello world"
+  "data": "hello world"
 }
 ```
 
@@ -34,13 +34,13 @@ Authentication: bearer [발급받은JWT토큰]
 Set-Cookie: hello=world
 
 {
-	"message": "안녕하세요"
+  "message": "안녕하세요"
 }
 ```
 
 # 시작
 
-메인페이지 `GET /`
+### `GET /`
 
 메인페이지 받아올 수 있습니다.
 
@@ -52,13 +52,12 @@ GET /
 
 ## response
 
-웹페이지
+응답으로 웹앱을 보내줍니다.
+
 
 # 사용자
 
-회원가입 `POST /users/signup`
-
-> POST /user/signup
+### `POST /users/signup`
 
 회원가입 요청을 보냅니다.
 
@@ -110,9 +109,7 @@ POST /user/signup
 }
 ```
 
-로그인 `POST /users/signin`
-
-> POST users/signin
+### `POST /users/signin`
 
 ## request
 
@@ -150,8 +147,7 @@ Set-Cookie: JWT토큰
 	"message": "-임시- 로그인 실패"
 }
 ```
-
-로그아웃 `POST /users/logout`
+### `POST /users/logout`
 
 로그아웃 요청을 보냅니다.
 
@@ -174,8 +170,7 @@ POST /users/logout
 	"message": "-임시- 로그아웃 완료"
 }
 ```
-
-마이페이지 `GET /mypage/:userid`
+### `GET /mypage/:userid`
 
 마이페이지에 표시될 정보를 요청합니다.
 유저정보, 유저즐겨찾기 등
@@ -219,9 +214,9 @@ Authentication: bearer [발급받은JWT토큰]
 
 # 매장
 
-매장 검색 `POST /stores/search`
+### `POST /stores/search`
 
-> 해당조건에 따른 매장을 검색 요청합니다.
+해당조건에 따른 매장을 검색 요청합니다.
 
 ## request
 
@@ -262,9 +257,7 @@ POST /search/stores
 }
 ```
 
-매장 정보 `GET /stores/:storeid`
-
-> GET /stores/:storeid
+### `GET /stores/:storeid`
 
 매장 정보를 요청합니다.
 
@@ -311,9 +304,9 @@ GET /stores/:storeid
 }
 ```
 
-매장 등록 `POST /stores`
+### `POST /stores`
 
-> 매장 등록 요청합니다.
+매장 등록 요청합니다.
 
 ## request
 
@@ -350,7 +343,7 @@ Authentication: [발급받은 점주JWT토큰]
 
 # 리뷰
 
-리뷰 작성 `POST /stores/rivews`
+### `POST /stores/rivews`
 
 리뷰 작성요청을 합니다.
 
@@ -393,7 +386,7 @@ Authentication: bearer [발급받은 JWT토큰]
 }
 ```
 
-리뷰 수정 `PUT /stores/rivews`
+### `PUT /stores/rivews`
 
 리뷰 수정요청을 합니다.
 
@@ -424,7 +417,7 @@ Authentication: bearer [발급받은 JWT토큰]
 
 ```
 
-리뷰 삭제 `DELETE /stroes/rivews/:rivewid`
+### `DELETE /stroes/rivews/:rivewid`
 
 리뷰 삭제요청을 합니다.
 
@@ -440,6 +433,6 @@ DELETE /stores/rivews/:rivewid
 200 OK
 
 {
-	"message": "-임시- 리뷰 삭제 완료"
+  "message": "-임시- 리뷰 삭제 완료"
 }
 ```
