@@ -141,7 +141,7 @@ Authentication: bearer "발급받은JWT토큰"
 
 ### 요청 완료
 
-```json
+```jsx
 200 OK
 
 {
@@ -149,7 +149,7 @@ Authentication: bearer "발급받은JWT토큰"
   "nickname": "사용자 닉네임",
   "bookmark": [
     {
-      storeId: "매장 id"
+      "storeId": "매장 id"
     },
     ...
   ]
@@ -158,7 +158,7 @@ Authentication: bearer "발급받은JWT토큰"
 
 ### JWT토큰 권한인증 실패
 
-```json
+```jsx
 401 Unauthorized
 
 {
