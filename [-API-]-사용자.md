@@ -121,3 +121,47 @@ POST /users/logout
   "message": "-임시- 로그아웃 완료"
 }
 ```
+
+<br>
+<br>
+## 마이페이지 `GET /mypage/:userid`
+
+마이페이지에 표시될 정보를 요청합니다.
+유저정보, 유저즐겨찾기 등
+
+### request
+
+```json
+GET /mypage/:userid
+
+Authentication: bearer "발급받은JWT토큰"
+```
+
+### response
+
+### 요청 완료
+
+```json
+200 OK
+
+{
+  "email": "사용자 이메일",
+  "nickname": "사용자 닉네임",
+  "bookmark": [
+    {
+      storeId: "매장 id"
+    },
+    ...
+  ]
+}
+```
+
+### JWT토큰 권한인증 실패
+
+```json
+401 Unauthorized
+
+{
+  "message": "-임시- 토큰 인증 실패"
+}
+```
