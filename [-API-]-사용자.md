@@ -124,6 +124,7 @@ POST /users/logout
 
 <br>
 <br>
+
 ## 마이페이지 `GET /mypage/:userid`
 
 마이페이지에 표시될 정보를 요청합니다.
@@ -134,14 +135,14 @@ POST /users/logout
 ```json
 GET /mypage/:userid
 
-Authentication: bearer "발급받은JWT토큰"
+Authentication: bearer (발급받은JWT토큰)
 ```
 
 ### response
 
 ### 요청 완료
 
-```jsx
+```json
 200 OK
 
 {
@@ -151,14 +152,14 @@ Authentication: bearer "발급받은JWT토큰"
     {
       "storeId": "매장 id"
     },
-    ...
+    ,,,
   ]
 }
 ```
 
 ### JWT토큰 권한인증 실패
 
-```jsx
+```json
 401 Unauthorized
 
 {
