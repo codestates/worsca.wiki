@@ -7,7 +7,7 @@
 ### Request
 
 ```json
-POST /user/signup
+POST /users/signup
 
 {
   "email": "사용자 이메일",
@@ -19,30 +19,30 @@ POST /user/signup
 
 ### Response
 
-### 회원가입 완료
+### success
 
-```json
-201 Created
+- 회원가입 완료
 
-{
-  "data": "",
-  "message": "-임시- 회원가입 성공"
-}
-```
+    ```json
+    201 Created
 
-### 회원가입 실패
+    {
+      "message": "-임시- 회원가입 성공"
+    }
+    ```
 
-- 잘못된 요청
+### fail
+
+1. 잘못된 요청
 
     ```json
     400 Bad Request
     {
-      "data": "",
       "message": "-임시- 잘못된 요청"
     }
     ```
 
-- 이메일 중복
+2. 이메일 중복
 
     ```json
     409 Conflict
@@ -71,7 +71,7 @@ POST users/signin
 
 ### response
 
-### 로그인 성공
+### success
 
 ```json
 200 OK
@@ -79,22 +79,34 @@ POST users/signin
 Set-Cookie: JWT토큰
 
 {
-  "data":{
+  "user":{
     "email": "사용자 이메일"
+    "nickname": "사용자 닉네임"
   },
   "message": "-임시- 로그인 성공"
 }
 ```
 
-### 로그인 실패
+### fail
 
-```json
-401 Unauthorized
+1. 해당 유저가 존재하지 않음
+    ```json
+    401 Unauthorized
 
-{
-  "message": "-임시- 로그인 실패"
-}
-```
+    {
+      "message": "-임시- 해당 유저 존재하지 않음"
+    }
+    ```
+2. 비밀번호가 일치하지 않음
+    ```json
+    401 Unauthorized
+    
+    {
+      "message": "-임시- 비밀번호 일치하지 않음
+    }
+    ```
+
+
 <br>
 <br>
 
