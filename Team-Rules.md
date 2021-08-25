@@ -11,6 +11,32 @@
 7. 점심식사시간 **1시간 15분**
 8. 주말 push 및 merge 금지
 
-### 변수 형태 - Camel-case
+### 변수 형태 - camelCase
 
 ### node & npm & prettier 버전 통일
+- node
+  - 16.7.0
+- npm
+  - 7.20.3
+- prettier
+```
+{
+    "javascript.preferences.quoteStyle": "single",
+    "typescript.preferences.quoteStyle": "single",
+    "editor.minimap.enabled": false,
+    "terminal.external.windowsExec": "D:\\\\Git\\bin\\bash.exe",
+    "explorer.confirmDragAndDrop": false,
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "editor.formatOnSave": true,
+    "editor.linkedEditing": true,
+    "liveServer.settings.donotShowInfoMsg": true,
+    "powermode.enabled": true,
+    "powermode.presets": "fireworks",
+    "tabnine.experimentalAutoImports": true,
+    "javascript.updateImportsOnFileMove.enabled": "always",
+    "workbench.colorTheme": "Default Dark+",
+    "explorer.confirmDelete": false
+}
+```
