@@ -25,7 +25,7 @@ header
 ```json
 POST /hello/world
 
-Authentication: bearer "발급받은JWT토큰"
+Authorization: bearer "발급받은JWT토큰"
 
 {
   "data": "hello world"
