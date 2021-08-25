@@ -21,22 +21,25 @@
 - prettier
 ```
 {
+  "workbench.iconTheme": "material-icon-theme",
     "javascript.preferences.quoteStyle": "single",
     "typescript.preferences.quoteStyle": "single",
     "editor.minimap.enabled": false,
     "terminal.external.windowsExec": "D:\\\\Git\\bin\\bash.exe",
     "explorer.confirmDragAndDrop": false,
     "[javascript]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode"
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
     },
+    "editor.tokenColorCustomizations": {
+      "comments": "#FADBD8"
+    },
+    // prettier 정의
+    "prettier.useTabs": true,
     "editor.formatOnSave": true,
     "editor.linkedEditing": true,
-    "liveServer.settings.donotShowInfoMsg": true,
-    "powermode.enabled": true,
-    "powermode.presets": "fireworks",
-    "tabnine.experimentalAutoImports": true,
     "javascript.updateImportsOnFileMove.enabled": "always",
-    "workbench.colorTheme": "Default Dark+",
-    "explorer.confirmDelete": false
+    "workbench.colorTheme": "Material Theme",
+    "explorer.confirmDelete": false,
+    "editor.tabSize": 2,
 }
 ```
