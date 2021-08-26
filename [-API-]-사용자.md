@@ -13,7 +13,6 @@ POST /users/signup
   "email": "사용자 이메일",
   "password": "사용자 비밀번호",
   "nickname": "사용자 닉네임",
-  "mobile": "사용자 핸드폰 번호"
 }
 ```
 
