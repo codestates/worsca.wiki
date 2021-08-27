@@ -26,6 +26,10 @@ POST /users/signup
     201 Created
 
     {
+      "user": {
+        "email": "회원가입한 이메일",
+        "nickname": "회원가입한 닉네임"
+      },
       "message": "-임시- 회원가입 성공"
     }
     ```
@@ -33,7 +37,7 @@ POST /users/signup
 ### fail
 
 1. 잘못된 요청
-
+   요청항목이 부족하거나 초과될 때, 유효성에 맞지 않을 때
     ```json
     400 Bad Request
     {
@@ -79,7 +83,7 @@ Set-Cookie: JWT토큰
 
 {
   "user":{
-    "email": "사용자 이메일"
+    "email": "사용자 이메일",
     "nickname": "사용자 닉네임"
   },
   "message": "-임시- 로그인 성공"
@@ -136,7 +140,7 @@ POST /users/logout
 <br>
 <br>
 
-## 마이페이지 `GET /mypage/:userid`
+## 마이페이지 `GET /users/mypage/:userid`
 
 마이페이지에 표시될 정보를 요청합니다.
 유저정보, 유저즐겨찾기 등
@@ -144,14 +148,14 @@ POST /users/logout
 ### request
 
 ```json
-GET /mypage/:userid
+GET /users/mypage/:userid
 
-Authentication: bearer (발급받은JWT토큰)
+Authorization: bearer (발급받은JWT토큰)
 ```
 
 ### response
 
-### 요청 완료
+### success
 
 ```json
 200 OK
@@ -168,12 +172,68 @@ Authentication: bearer (발급받은JWT토큰)
 }
 ```
 
-### JWT토큰 권한인증 실패
+### fail
+
+1. JWT토큰 권한인증 실패
 
 ```json
 401 Unauthorized
 
 {
   "message": "-임시- 토큰 인증 실패"
+}
+```
+
+<br>
+<br>
+
+## 계정 삭제 `POST /users/deleteaccount`
+
+계정삭제 요청을 보냅니다.
+
+### request
+
+```json
+POST /users/deleteaccount
+
+Authorization: bearer (발급받은JWT토큰)
+
+{
+  "email": "사용자 이메일",
+  "password": "사용자 비밀번호"
+}
+```
+
+### response
+
+### success
+
+```json
+200 OK
+
+{
+  "message":"-임시- 삭제 완료"
+}
+```
+
+### fail
+
+1. 해당 유저 존재하지 않음
+
+```json
+401 Unauthorized
+
+{
+  "message": "-임시- 해당 유저 존재하지 않음"
+}
+```
+
+2. 비밀번호가 일치하지 않음
+
+```json
+401 Unauthorized
+
+{
+  "message": "-임시- 비밀번호가 일치하지 않음"
 }
 ```
