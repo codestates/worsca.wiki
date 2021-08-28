@@ -167,7 +167,7 @@ Authorization: bearer (발급받은JWT토큰)
     {
       "id": "review고유 아이디",
       "user_email": "review 작성자 이메일",
-      "store_id": "review가 작성된 매장,
+      "store_id": "review가 작성된 매장",
       "contents": "review내용",
       "rating": "매장 평가점수",
       "decibel": "매장 소음도",
