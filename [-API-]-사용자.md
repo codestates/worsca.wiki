@@ -140,7 +140,7 @@ POST /users/logout
 <br>
 <br>
 
-## 마이페이지 `GET /users/mypage/:userid`
+## 마이페이지 `GET /users/mypage/:email`
 
 마이페이지에 표시될 정보를 요청합니다.
 유저정보, 유저즐겨찾기 등
@@ -148,7 +148,7 @@ POST /users/logout
 ### request
 
 ```json
-GET /users/mypage/:userid
+GET /users/mypage/:email
 
 Authorization: bearer (발급받은JWT토큰)
 ```
@@ -163,11 +163,27 @@ Authorization: bearer (발급받은JWT토큰)
 {
   "email": "사용자 이메일",
   "nickname": "사용자 닉네임",
+  "reviews":[
+    {
+      "id": "review고유 아이디",
+      "user_email": "review 작성자 이메일",
+      "store_id": "review가 작성된 매장,
+      "contents": "review내용",
+      "rating": "매장 평가점수",
+      "decibel": "매장 소음도",
+      "caretedAt": "YYYY-MM-DDTHH:MM:SS.000Z",
+      "updatedAt": "YYYY-MM-DDTHH:MM:SS.000Z"  
+    },
+    "..."
+  ],
   "bookmark": [
     {
-      "storeId": "매장 id"
+      "storeId": "북마크한 매장 id",
+      "total_rating": "매장 평가점수 총 합계",
+      "total_decibel": "매장 소음도 총 합계",
+      "total_reviewers": "review 총 갯수"
     },
-    ,,,
+    "..."
   ]
 }
 ```
@@ -181,6 +197,16 @@ Authorization: bearer (발급받은JWT토큰)
 
 {
   "message": "-임시- 토큰 인증 실패"
+}
+```
+
+2. 해당 유저 존재하지않음
+
+```json
+401 Unauthorized
+
+{
+  "message": "해당 유저가 존재하지 않습니다.
 }
 ```
 
