@@ -1,12 +1,12 @@
 # 리뷰
-## 리뷰 작성 `POST /stores/:storeId/rivews/:email`
+## 리뷰 작성 `POST /stores/:storeId/rivews`
 
 리뷰 작성요청을 합니다.
 
 ### request
 
 ```json
-POST /stores/:storeId/rivews/:email
+POST /stores/:storeId/rivews
 
 Authorization: bearer (발급받은 JWT토큰)
 
