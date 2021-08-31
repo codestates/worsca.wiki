@@ -150,9 +150,9 @@ Authorization: bearer (발급받은JWT토큰)
     },
     "..."
   ],
-  "bookmark": [
+  "bookmarks": [
     {
-      "storeId": "북마크한 매장 id",
+      "store_id": "북마크한 매장 id",
       "total_rating": "매장 평가점수 총 합계",
       "total_decibel": "매장 소음도 총 합계",
       "total_reviewers": "review 총 갯수"
