@@ -1,4 +1,54 @@
-# 매장
+## 매장 정보 `GET /stores/:storeid`
+
+매장 정보를 요청합니다.
+
+### request
+
+```json
+GET /stores/:storeid
+```
+
+### response
+
+```json
+200 OK
+
+{
+    "store": {
+    "rating": "매장 평점",
+    "number": "매장 번호",
+    "decibel": "매장 소음도",
+    "name": "매장 이름",
+    "address": "매장 주소",
+    "description": "매장 설명",
+    "hompage": "매장홈페이지 주소",
+    "hashtag": [
+      {
+        "tagId": "태그 id",
+        "tag": "tag명"
+      }
+    ],
+    "menu": [
+      {
+        "menu": "메뉴명",
+        "price": "메뉴가격"
+      }
+    ],
+    "review": [
+      {
+        "userId": "리뷰 작성자 이메일",
+        "contents": "리뷰 내용"
+      },
+      ...
+    ]
+  }
+}
+```
+
+<br>
+<br>
+
+# 구현 보류중
 ## 매장 검색 `POST /stores/search`
 
 해당조건에 따른 매장을 검색 요청합니다.
@@ -48,55 +98,6 @@ hashtag|[string]|해시 태그|x
 }
 ```
 
-<br>
-<br>
-
-## 매장 정보 `GET /stores/:storeid`
-
-매장 정보를 요청합니다.
-
-### request
-
-```json
-GET /stores/:storeid
-```
-
-### response
-
-```json
-200 OK
-
-{
-    "store": {
-    "rating": "매장 평점",
-    "number": "매장 번호",
-    "decibel": "매장 소음도",
-    "name": "매장 이름",
-    "address": "매장 주소",
-    "description": "매장 설명",
-    "hompage": "매장홈페이지 주소",
-    "hashtag": [
-      {
-        "tagId": "태그 id",
-        "tag": "tag명"
-      }
-    ],
-    "menu": [
-      {
-        "menu": "메뉴명",
-        "price": "메뉴가격"
-      }
-    ],
-    "review": [
-      {
-        "userId": "리뷰 작성자 이메일",
-        "contents": "리뷰 내용"
-      },
-      ...
-    ]
-  }
-}
-```
 <br>
 <br>
 
