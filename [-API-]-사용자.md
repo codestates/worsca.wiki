@@ -182,14 +182,14 @@ Authorization: bearer (발급받은JWT토큰)
 <br>
 <br>
 
-## 계정 삭제 `POST /users/:email`
+## 계정 삭제 `DELETE /users`
 
 계정삭제 요청을 보냅니다.
 
 ### request
 
 ```json
-POST /users/:email
+DELETE /users
 
 Authorization: bearer (발급받은JWT토큰)
 
@@ -206,7 +206,7 @@ Authorization: bearer (발급받은JWT토큰)
 200 OK
 
 {
-  "message":"회원퇴가 완료되었습니다."
+  "message":"회원탈퇴가 완료되었습니다."
 }
 ```
 
