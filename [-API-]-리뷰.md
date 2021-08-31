@@ -107,7 +107,7 @@ Authorization: bearer (발급받은 JWT토큰)
 2. 해당 리뷰 없음
 
 ```json
-204 No Content
+404 Not Found
 
 {
   "message": "해당 리뷰가 없습니다."
@@ -144,7 +144,7 @@ DELETE /stores/rivews/:rivewid
 2. 해당 리뷰 없음
 
 ```json
-204 No Content
+404 Not Found
 
 {
   "message": "해당 리뷰가 없습니다."
