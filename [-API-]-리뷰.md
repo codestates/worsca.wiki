@@ -1,18 +1,16 @@
 # 리뷰
-## 리뷰 작성 `POST /stores/rivews`
+## 리뷰 작성 `POST /stores/:storeId/rivews/:email`
 
 리뷰 작성요청을 합니다.
 
 ### request
 
 ```json
-POST /stores/rivews
+POST /stores/:storeId/rivews/:email
 
-Authentication: bearer (발급받은 JWT토큰)
+Authorization: bearer (발급받은 JWT토큰)
 
 {
-  "storeId": "매장id",
-  "userId": "사용자이메일",
   "content": "리뷰 내용",
   "rating": "매장 평점",
   "decibel": "매장 소음도"
@@ -21,44 +19,62 @@ Authentication: bearer (발급받은 JWT토큰)
 
 ### response
 
-### 리뷰 작성 완료
+### success
 
 ```json
 201 Created
 
 {
-  "message": "-임시- 리뷰 작성 완료"
+  "review": {
+    "id": "리뷰 고유id",
+    "user_email": "리뷰 작성자 이메일",
+    "store_id": "리뷰가 작성되어있는 매장 id",
+    "contents": "리뷰 내용",
+    "ratring": "리뷰 평점",
+    "decibel": "리뷰 소음도 평점",
+    "createdAt": "리뷰 생성 날짜",
+    "updatedAt": "리뷰 수정 날짜"
+  },
+  "message": "리뷰가 작성 되었습니다."
 }
 
 ```
 
-### 이미 작성 했음
+### fail
 
 ```json
 409 Confilt
 
 {
-  "message": "-임시- 이미 리뷰를 작성함"
+  "review": {
+    "id": "리뷰 고유id",
+    "user_email": "리뷰 작성자 이메일",
+    "store_id": "리뷰가 작성되어있는 매장 id",
+    "contents": "리뷰 내용",
+    "ratring": "리뷰 평점",
+    "decibel": "리뷰 소음도 평점",
+    "createdAt": "리뷰 생성 날짜",
+    "updatedAt": "리뷰 수정 날짜"
+  },
+  "message": "이미 리뷰를 작성했습니다."
 }
 ```
 
 <br>
 <br>
 
-## 리뷰 수정 `PUT /stores/rivews`
+## 리뷰 수정 `PUT /stores/rivews/:reviewId`
 
 리뷰 수정요청을 합니다.
 
 ### request
 
 ```json
-PUT /stores/rivews
+PUT /stores/rivews/:reviewId
 
-Authentication: bearer (발급받은 JWT토큰)
+Authorization: bearer (발급받은 JWT토큰)
 
 {
-  "storeId": "매장id",
-  "userId": "사용자이메일",
   "content": "리뷰 내용",
   "rating": "매장 평점",
   "decibel": "매장 소음도"
@@ -67,13 +83,35 @@ Authentication: bearer (발급받은 JWT토큰)
 
 ### response
 
+### success
+
+1. 리뷰 수정 완료
 ```json
 200 OK
 
 {
-  "message": "-임시- 리뷰 수정 완료"
+  "review": {
+    "id": "리뷰 고유id",
+    "user_email": "리뷰 작성자 이메일",
+    "store_id": "리뷰가 작성되어있는 매장 id",
+    "contents": "리뷰 내용",
+    "ratring": "리뷰 평점",
+    "decibel": "리뷰 소음도 평점",
+    "createdAt": "리뷰 생성 날짜",
+    "updatedAt": "리뷰 수정 날짜"
+  },
+  "message": "리뷰가 수정되었습니다."
 }
+```
 
+2. 해당 리뷰 없음
+
+```json
+204 No Content
+
+{
+  "message": "해당 리뷰가 없습니다."
+}
 ```
 
 <br>
@@ -91,10 +129,24 @@ DELETE /stores/rivews/:rivewid
 
 ### response
 
+### success
+
+1. 삭제 완료
+
 ```json
 200 OK
 
 {
-  "message": "-임시- 리뷰 삭제 완료"
+  "message": "리뷰가 삭제되었습니다."
+}
+```
+
+2. 해당 리뷰 없음
+
+```json
+204 No Content
+
+{
+  "message": "해당 리뷰가 없습니다."
 }
 ```
