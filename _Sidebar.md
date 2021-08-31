@@ -13,3 +13,4 @@
 - [사용자](https://github.com/codestates/worsca/wiki/%5B-API-%5D-%EC%82%AC%EC%9A%A9%EC%9E%90)
 - [매장](https://github.com/codestates/worsca/wiki/%5B-API-%5D-%EB%A7%A4%EC%9E%A5)
 - [리뷰](https://github.com/codestates/worsca/wiki/%5B-API-%5D-%EB%A6%AC%EB%B7%B0)
+- [북마크](https://github.com/codestates/worsca/wiki/%5B-API-%5D-%EB%B6%81%EB%A7%88%ED%81%AC)
