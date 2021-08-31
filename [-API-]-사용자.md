@@ -30,7 +30,7 @@ POST /users/signup
         "email": "회원가입한 이메일",
         "nickname": "회원가입한 닉네임"
       },
-      "message": "-임시- 회원가입 성공"
+      "message": "회원가입에 성공했습니다."
     }
     ```
 
@@ -41,7 +41,7 @@ POST /users/signup
     ```json
     400 Bad Request
     {
-      "message": "-임시- 잘못된 요청"
+      "message": "잘못된 요청입니다."
     }
     ```
 
@@ -51,7 +51,7 @@ POST /users/signup
     409 Conflict
 
     {
-      "message": "-임시- 이메일 중복"
+      "message": "동일한 이메일을 가지고있는 유저가 있습니다."
     }
     ```
 
@@ -66,6 +66,7 @@ POST /users/signup
 
 ```json
 POST users/signin
+
 {
   "email": "사용자 이메일",
   "password": "사용자 비밀번호"
@@ -86,7 +87,7 @@ Set-Cookie: JWT토큰
     "email": "사용자 이메일",
     "nickname": "사용자 닉네임"
   },
-  "message": "-임시- 로그인 성공"
+  "message": "로그인에 성공하였습니다."
 }
 ```
 
@@ -97,7 +98,7 @@ Set-Cookie: JWT토큰
     401 Unauthorized
 
     {
-      "message": "-임시- 해당 유저 존재하지 않음"
+      "message": "해당 유저가 존재하지 않습니다."
     }
     ```
 2. 비밀번호가 일치하지 않음
@@ -105,37 +106,10 @@ Set-Cookie: JWT토큰
     401 Unauthorized
     
     {
-      "message": "-임시- 비밀번호 일치하지 않음
+      "message": "비밀번호가 일치하지 않습니다."
     }
     ```
 
-
-<br>
-<br>
-
-## 로그아웃 `POST /users/logout`
-
-로그아웃 요청을 보냅니다.
-
-### request
-
-```json
-POST /users/logout
-
-{
-  "userId": "사용자 이메일"
-}
-```
-
-### response
-
-```json
-200 OK
-
-{
-  "message": "-임시- 로그아웃 완료"
-}
-```
 
 <br>
 <br>
@@ -190,17 +164,7 @@ Authorization: bearer (발급받은JWT토큰)
 
 ### fail
 
-1. JWT토큰 권한인증 실패
-
-```json
-401 Unauthorized
-
-{
-  "message": "-임시- 토큰 인증 실패"
-}
-```
-
-2. 해당 유저 존재하지않음
+1. 해당 유저 존재하지않음
 
 ```json
 401 Unauthorized
@@ -210,22 +174,26 @@ Authorization: bearer (발급받은JWT토큰)
 }
 ```
 
+2. JWT 토큰 인증 실패
+
+토큰 인증 실패 URL~~
+(나중에 URL 추가)
+
 <br>
 <br>
 
-## 계정 삭제 `POST /users/deleteaccount`
+## 계정 삭제 `POST /users/:email`
 
 계정삭제 요청을 보냅니다.
 
 ### request
 
 ```json
-POST /users/deleteaccount
+POST /users/:email
 
 Authorization: bearer (발급받은JWT토큰)
 
 {
-  "email": "사용자 이메일",
   "password": "사용자 비밀번호"
 }
 ```
@@ -238,7 +206,7 @@ Authorization: bearer (발급받은JWT토큰)
 200 OK
 
 {
-  "message":"-임시- 삭제 완료"
+  "message":"회원퇴가 완료되었습니다."
 }
 ```
 
@@ -250,7 +218,7 @@ Authorization: bearer (발급받은JWT토큰)
 401 Unauthorized
 
 {
-  "message": "-임시- 해당 유저 존재하지 않음"
+  "message": "해당 유저가 존재하지 않습니다."
 }
 ```
 
@@ -260,6 +228,40 @@ Authorization: bearer (발급받은JWT토큰)
 401 Unauthorized
 
 {
-  "message": "-임시- 비밀번호가 일치하지 않음"
+  "message": "비밀번호가 일치하지 않습니다."
+}
+```
+
+3. JWT 토큰 인증 실패
+
+토큰 인증 실패 URL~~
+(나중에 URL 추가)
+
+<br>
+<br>
+
+# 구현 보류중
+
+## 로그아웃 `POST /users/logout`
+
+로그아웃 요청을 보냅니다.
+
+### request
+
+```json
+POST /users/logout
+
+{
+  "userId": "사용자 이메일"
+}
+```
+
+### response
+
+```json
+200 OK
+
+{
+  "message": "-임시- 로그아웃 완료"
 }
 ```
