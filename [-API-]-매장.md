@@ -14,34 +14,24 @@ GET /stores/:storeid
 200 OK
 
 {
-    "store": {
-    "rating": "매장 평점",
-    "number": "매장 번호",
-    "decibel": "매장 소음도",
-    "name": "매장 이름",
-    "address": "매장 주소",
-    "description": "매장 설명",
-    "hompage": "매장홈페이지 주소",
-    "hashtag": [
-      {
-        "tagId": "태그 id",
-        "tag": "tag명"
-      }
-    ],
-    "menu": [
-      {
-        "menu": "메뉴명",
-        "price": "메뉴가격"
-      }
-    ],
-    "review": [
-      {
-        "userId": "리뷰 작성자 이메일",
-        "contents": "리뷰 내용"
-      },
-      ...
-    ]
-  }
+  "store_id": "매장 id",
+  "owner_id": "매장 소유자 id",
+  "total_rating": "평점 합계",
+  "total_decibel": "소음도 합계",
+  "total_reviewers": "리뷰 작성자 총합",
+  "reviews": [
+    {
+      "id": "리뷰 고유id",
+      "user_email": "리뷰 작성자 이메일",
+      "store_id": "리뷰 작성된 매장 id",
+      "contents": "리뷰 내용",
+      "rating": "리뷰 평점",
+      "decibel": "리뷰 소음도 평점",
+      "createdAt": "리뷰 생성 날짜",
+      "updatedAt": "리뷰 수정 날자"
+    },
+    "..."
+  ]
 }
 ```
 
