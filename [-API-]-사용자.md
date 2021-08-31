@@ -114,7 +114,7 @@ Set-Cookie: JWT토큰
 <br>
 <br>
 
-## 마이페이지 `GET /users/mypage/:email`
+## 마이페이지 `GET /users/mypage`
 
 마이페이지에 표시될 정보를 요청합니다.
 유저정보, 유저즐겨찾기 등
@@ -122,7 +122,7 @@ Set-Cookie: JWT토큰
 ### request
 
 ```json
-GET /users/mypage/:email
+GET /users/mypage
 
 Authorization: bearer (발급받은JWT토큰)
 ```
