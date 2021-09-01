@@ -11,7 +11,7 @@ POST /stores/:storeId/rivews
 Authorization: bearer (발급받은 JWT토큰)
 
 {
-  "content": "리뷰 내용",
+  "contents": "리뷰 내용",
   "rating": "매장 평점",
   "decibel": "매장 소음도"
 }
@@ -75,7 +75,7 @@ PUT /stores/rivews/:reviewId
 Authorization: bearer (발급받은 JWT토큰)
 
 {
-  "content": "리뷰 내용",
+  "contents": "리뷰 내용",
   "rating": "매장 평점",
   "decibel": "매장 소음도"
 }
