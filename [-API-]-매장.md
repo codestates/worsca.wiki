@@ -48,7 +48,7 @@ GET /stores/:storeid
 POST /stores
 
 {
-  "storeList":[storeId, "..."]
+  "storeList":["storeId", "..."]
 }
 ```
 
@@ -58,7 +58,7 @@ POST /stores
 200 OK
 
 {
-  stores: [
+  "stores": [
     {
       "store_id": "매장 id",
       "owner_id": "매장 소유자 id",
