@@ -38,6 +38,55 @@ GET /stores/:storeid
 <br>
 <br>
 
+## 매장 정보 `POST /stores`
+
+매장 정보를 요청합니다.
+
+### request
+
+```json
+POST /stores
+
+{
+  "storeList":[storeId, "..."]
+}
+```
+
+### response
+
+```json
+200 OK
+
+{
+  stores: [
+    {
+      "store_id": "매장 id",
+      "owner_id": "매장 소유자 id",
+      "total_rating": "평점 합계",
+      "total_decibel": "소음도 합계",
+      "total_reviewers": "리뷰 작성자 총합",
+      "reviews": [
+        {
+          "id": "리뷰 고유id",
+          "user_email": "리뷰 작성자 이메일",
+          "store_id": "리뷰 작성된 매장 id",
+          "contents": "리뷰 내용",
+          "rating": "리뷰 평점",
+          "decibel": "리뷰 소음도 평점",
+          "createdAt": "리뷰 생성 날짜",
+          "updatedAt": "리뷰 수정 날자"
+        },
+        "..."
+      ]
+    },
+    "..."
+  ]
+}
+```
+
+<br>
+<br>
+
 # 구현 보류중
 ## 매장 검색 `POST /stores/search`
 
