@@ -38,9 +38,9 @@ GET /stores/:storeid
 <br>
 <br>
 
-## 매장 정보 `POST /stores`
+## 여러 매장 정보 `POST /stores`
 
-매장 정보를 요청합니다.
+여러 매장 정보를 요청합니다.
 
 ### request
 
