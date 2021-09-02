@@ -10,22 +10,41 @@
 
 # Server-Side Flow Chart
 
-### 매장 정보 요청
+## 사용자
 
-![store-info](https://user-images.githubusercontent.com/78804014/131270914-02ef9867-4f63-4b4e-883f-a36b23a0bead.jpg)
+### 회원 가입 요청
+![Server FlowChart - 회원 가입 요청](https://user-images.githubusercontent.com/78804014/131868095-d8418ab1-1a8b-405c-8c4c-4433ee83b529.jpg)
+
+### 로그인 요청
+![Server FlowChart - 로그인 요청](https://user-images.githubusercontent.com/78804014/131868131-ae2de2a1-4233-4002-9183-d2f0372cca05.jpg)
 
 ### 마이페이지 요청
+![Server FlowChart - 마이페이지 요청](https://user-images.githubusercontent.com/78804014/131868147-d148ddf8-17f7-4335-b130-329cae6b8988.jpg)
 
-![mypage](https://user-images.githubusercontent.com/78804014/131270919-550ccf2e-60d9-4872-8ae8-e34e18173880.jpg)
+### 계정 삭제 요청
+![Server FlowChart - 계정 삭제 요청](https://user-images.githubusercontent.com/78804014/131868155-bd90b844-2f5a-46a8-ab6c-a421553c6b69.jpg)
 
-### 리뷰 추가
+## 매장
+### 매장 정보 요청
+![Server FlowChart - 하나의 매장 정보(매장 상세정보)에 대해 요청](https://user-images.githubusercontent.com/78804014/131868518-cd7b4904-af58-4696-835c-737f7cade5a6.jpg)
 
-![add-review](https://user-images.githubusercontent.com/78804014/131270921-de74ba6a-92e3-49c7-90b4-5d48578bfde6.jpg)
+### 여러 매장 정보 요청
+![Server FlowChart - 여러 매장 정보에 대해 요청](https://user-images.githubusercontent.com/78804014/131868505-f51a6980-913e-4243-84b4-71efd886f122.jpg)
+
+## 리뷰
+### 리뷰 작성
+![Server FlowChart - 리뷰 작성](https://user-images.githubusercontent.com/78804014/131868688-2066f6f1-c559-4332-a31b-15e76127fa25.jpg)
 
 ### 리뷰 수정
-
-![update-review](https://user-images.githubusercontent.com/78804014/131270924-58c5a8d5-89bf-44c2-a3e2-2de806d48455.jpg)
+![Server FlowChart - 리뷰 수정 요청](https://user-images.githubusercontent.com/78804014/131868686-d41d32b6-6048-44fa-bcb0-7a062e5a70d1.jpg)
 
 ### 리뷰 삭제
+![Server FlowChart - 리뷰 삭제 요청](https://user-images.githubusercontent.com/78804014/131868679-d16ac2f9-52a8-4547-ba0d-e5becdb476bb.jpg)
 
-![remove-review](https://user-images.githubusercontent.com/78804014/131270927-b395b7b2-6aba-42cc-97f1-800f3aaba83b.jpg)
+## 북마크
+### 북마크 작성
+![Server FlowChart - 북마크 작성](https://user-images.githubusercontent.com/78804014/131868868-8e15b5e4-149c-4865-b8bf-68fe18912eb1.jpg)
+
+### 북마크 삭제
+![Server FlowChart - 북마크 삭제](https://user-images.githubusercontent.com/78804014/131868862-2a581b2f-437f-49f7-8378-4a7cb06021a9.jpg)
+
