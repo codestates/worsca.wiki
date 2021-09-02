@@ -1,5 +1,7 @@
 # Client-Side Flow Chart
-![Flowchart](https://user-images.githubusercontent.com/79843401/130584050-619eed23-1fcc-4ba6-8b47-a79852f84118.jpg)
+![Flowchart (1)](https://user-images.githubusercontent.com/76937994/131853271-af81243d-0dfb-40b1-a991-da518a943ff2.jpg)
+![Flowchart (2)](https://user-images.githubusercontent.com/76937994/131853279-6b52ac9f-8b6d-4bd7-9750-0d41fcdc5588.jpg)
+![Flowchart (3)](https://user-images.githubusercontent.com/76937994/131853287-b765767c-232d-4e2d-b865-2f98e5dcb5db.jpg)
 
 <br>
 <br>
