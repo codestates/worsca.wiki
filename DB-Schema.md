@@ -1,2 +1,2 @@
 ## DB Schema
-![ㄴ](https://user-images.githubusercontent.com/79843401/130583648-b043b561-5199-4db6-be6c-a9ac2c0eaf69.png)
+![worsca](https://user-images.githubusercontent.com/78804014/131869454-c3d587b4-c573-41a4-98d0-4ae55e6cb1de.png)
